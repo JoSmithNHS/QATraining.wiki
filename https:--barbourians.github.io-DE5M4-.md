@@ -1,1 +1,0 @@
-Ian's training page
